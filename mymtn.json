@@ -1,0 +1,71 @@
+{
+  "GetStartedPage": {
+    "getStartedBtn": "Let's get started"
+  },
+  "SignInOptions": {
+    "phoneSignIn": "Phone Number sign in",
+    "googleSignIn": "Google sign in",
+    "appleSignIn": "Apple sign in",
+    "LogInbtn": "Log In",
+    "PhoneLoginPage": {
+      "phoneNumberField": "login_input",
+      "OTPPage": {
+        "field1": "new UiSelector().resourceId(\"otp_input\").instance(0)",
+        "field2": "new UiSelector().resourceId(\"otp_input\").instance(1)",
+        "field3": "new UiSelector().resourceId(\"otp_input\").instance(2)",
+        "field4": "new UiSelector().resourceId(\"otp_input\").instance(3)",
+        "field5": "new UiSelector().resourceId(\"otp_input\").instance(4)",
+        "field6": "new UiSelector().resourceId(\"otp_input\").instance(5)",
+        "changeNumber": "new UiSelector().text(\"Change\")",
+        "resendOTP": "new UiSelector().text(\"Resend OTP\")",
+        "enableBiometricPrompt": "Enable biometric access prompt"
+      }
+    },
+    "TermsAndConditions": "new UiSelector().text(\"Terms & Conditions\")",
+    "PrivacyPolicy": "new UiSelector().text(\"Privacy Policy\")",
+    "appleIcon": "//android.widget.ScrollView/android.view.ViewGroup/android.view.ViewGroup[4]/android.view.ViewGroup",
+    "googleIcon": "//android.widget.ScrollView/android.view.ViewGroup/android.view.ViewGroup[5]/android.view.ViewGroup"
+  },
+  "HomePage": {
+    "profileIcon": "new UiSelector().className(\"android.view.ViewGroup\").instance(21)",
+    "ProfileSection": {
+      "home": "new UiSelector().text(\"0\").instance(1)",
+      "accountSummary": "new UiSelector().text(\"0\").instance(2)",
+      "securitySettings": "new UiSelector().text(\"0\").instance(3)",
+      "tariffPlans": "new UiSelector().text(\"0\").instance(4)",
+      "myProfile": "new UiSelector().text(\"0\").instance(5)",
+      "addNewNumber": "new UiSelector().text(\"0\").instance(6)",
+      "roaming": "new UiSelector().text(\"0\").instance(7)",
+      "more": "new UiSelector().text(\"0\").instance(8)",
+      "logOut": "new UiSelector().text(\"Log out\")",
+      "LogOutPrompt": {
+        "yesLogOut": "Yes, Log Out",
+        "noGoBack": "new UiSelector().text(\"No, Go Back\")"
+      }
+    },
+    "exploreLevel": "new UiSelector().className(\"com.horcrux.svg.PathView\").instance(7)",
+    "viewMomoBalance": "new UiSelector().className(\"com.horcrux.svg.SvgView\").instance(3)",
+    "notificationIcon": "new UiSelector().className(\"com.horcrux.svg.PathView\").instance(1)",
+    "searchIcon": "new UiSelector().className(\"com.horcrux.svg.PathView\").instance(0)",
+    "refreshBalance": "new UiSelector().text(\"Refresh Balance\")",
+    "defaultSwipeRight": {
+      "buyAirtime": "Buy Airtime",
+      "buyData": "Buy Data",
+      "viewDetails": "View details"
+    },
+    "swipeLeft": {
+      "addNumber": "Add Number",
+      "manageNumbers": "Manage Numbers"
+    },
+    "shortcuts": {
+      "mtnFibreX": "MTN FibreX",
+      "roaming": "Roaming",
+      "share": "Share",
+      "borrow": "Borrow",
+      "offers": "Offers"
+    }
+  }
+}
+
+
+

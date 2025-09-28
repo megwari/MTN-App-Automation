@@ -1,0 +1,59 @@
+//Get Started Page
+Get Started - Let's get started
+
+//Sign in Options 
+Phone Number sign in - Phone Number sign in
+    //Phone Login Page
+    phone number - login_input
+       //OTP Page
+            field1- //new UiSelector().resourceId("otp_input").instance(0)
+            field2- //new UiSelector().resourceId("otp_input").instance(1)
+            field3- //new UiSelector().resourceId("otp_input").instance(2)
+            field4- //new UiSelector().resourceId("otp_input").instance(3)
+            field5 //new UiSelector().resourceId("otp_input").instance(4)
+            field6- //new UiSelector().resourceId("otp_input").instance(5)
+            change (wrong number) - new UiSelector().text("Change")
+            Resend OTP - new UiSelector().text("Resend OTP")
+                //Enable biometric access prompt
+    Terms and Conditions - new UiSelector().text("Terms & Conditions")
+    Privacy Policy - new UiSelector().text("Privacy Policy")
+    apple icon - new UiSelector().className("android.view.ViewGroup").instance(21)
+    google icon - new UiSelector().className("android.view.ViewGroup").instance(23)
+Google sign in - Google sign in   
+Apple sign in - Apple sign in
+
+//Home Page
+profile - new UiSelector().className("android.view.ViewGroup").instance(21)
+    //Profile Section
+    Home - new UiSelector().text("0").instance(1)
+    Account Summary - new UiSelector().text("0").instance(2)
+    Security settings - new UiSelector().text("0").instance(3)
+    Tariff Plans - new UiSelector().text("0").instance(4)
+    My Profile - new UiSelector().text("0").instance(5)
+    Add New Number - new UiSelector().text("0").instance(6)
+    Roaming - new UiSelector().text("0").instance(7)
+    More - new UiSelector().text("0").instance(8)
+    Log Out - new UiSelector().text("Log out")
+        Log Out prompt
+        LogOut Yes - Yes, Log Out
+        LogOut No - new UiSelector().text("No, Go Back")
+        
+explore level - new UiSelector().className("com.horcrux.svg.PathView").instance(7)
+view momo balance - new UiSelector().className("com.horcrux.svg.SvgView").instance(3)
+notificationicon - new UiSelector().className("com.horcrux.svg.PathView").instance(1)
+searchicon - new UiSelector().className("com.horcrux.svg.PathView").instance(0)
+
+Refresh Balance - new UiSelector().text("Refresh Balance")
+defaultswiperight - new UiSelector().resourceId("indicator").instance(2)
+    Buy Airtime - Buy Airtime
+    Buy Data - Buy Data
+    View details - View details
+swipeleft - new UiSelector().resourceId("indicator").instance(3)
+    Add Number - Add Number
+    Manage Numbers - Manage Numbers
+
+MTN FibreX - MTN FibreX
+Roaming - Roaming
+Share - Share
+Borrow - Borrow
+Offers - Offers
